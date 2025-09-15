@@ -1,0 +1,1 @@
+This one is very easy. A Mac and Linux build could easily be created by running pyinstaller while on a linux or mac OS. The python version should be 3.10.7 to mirror the latest version on the SSBMR web server. For a reference, see "builder.bat" in the repo.

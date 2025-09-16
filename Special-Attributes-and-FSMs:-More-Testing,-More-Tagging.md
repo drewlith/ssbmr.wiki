@@ -1,1 +1,3 @@
 While I think currently Special Attributes are implemented in a way that's pretty fun and interesting, truthfully I haven't gone as in-depth with them as I like and I still think there's a lot more potential with them. This project involves limit testing these attributes to find the maximum and minimum values we can get away with, and seeing how they interact with other attributes. Adding documentation on these attributes would also be amazing. Lastly, adding any tags that make sense so that more broad changes can be made would be a plus.
+
+The same goes for FSMs, how much can we change animation speeds without it causing major issues? What's fun and what isn't? Etc...
